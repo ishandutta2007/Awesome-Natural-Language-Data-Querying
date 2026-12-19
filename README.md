@@ -52,33 +52,33 @@ The broader NLP and conversational AI analytics market is estimated at **$45.7B�
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[MindsDB](https://github.com/mindsdb/mindsdb)** [![GitHub stars](https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white)](https://github.com/mindsdb/mindsdb/stargazers)  
+- **[MindsDB](https://github.com/mindsdb/mindsdb)** [![GitHub_Stars](https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white)](https://github.com/mindsdb/mindsdb/stargazers)  
   **AI query engine for federated data**—connects hundreds of data sources and lets you query them using natural language or SQL with AI tables and agents. **Best for**: teams wanting to unify databases, SaaS apps, and LLMs behind a single SQL/natural-language interface.
 
-- **[Chat2DB](https://github.com/chat2db/Chat2DB)** [![GitHub stars](https://img.shields.io/github/stars/chat2db/Chat2DB?style=social&color=white)](https://github.com/chat2db/Chat2DB/stargazers)  
+- **[Chat2DB](https://github.com/chat2db/Chat2DB)** [![GitHub_Stars](https://img.shields.io/github/stars/chat2db/Chat2DB?style=social&color=white)](https://github.com/chat2db/Chat2DB/stargazers)  
   **AI-driven SQL client and data management tool**—supports natural language-to-SQL generation, SQL optimization, and multi-database management (MySQL, PostgreSQL, Oracle, ClickHouse, and more). **Best for**: developers and analysts wanting an intelligent, local or web-based SQL IDE.
 
-- **[Vanna.AI](https://github.com/vanna-ai/vanna)** [![GitHub stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers)  
+- **[Vanna.AI](https://github.com/vanna-ai/vanna)** [![GitHub_Stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers)  
   **Python package using retrieval-augmented generation (RAG) to generate accurate SQL**—train on your data, then ask questions and get SQL that can be set up to run automatically. **Training data types**: DDL statements, documentation, and example SQL queries. **Vector store support**: Qdrant, ChromaDB, and others; LLM backends include OpenAI, Ollama, and more. **Best for**: teams wanting a RAG-based text-to-SQL library they can train on their own schema, docs, and queries.
 
-- **[DB-GPT](https://github.com/eosphoros-ai/DB-GPT)** [![GitHub stars](https://img.shields.io/github/stars/eosphoros-ai/DB-GPT?style=social&color=white)](https://github.com/eosphoros-ai/DB-GPT/stargazers)  
+- **[DB-GPT](https://github.com/eosphoros-ai/DB-GPT)** [![GitHub_Stars](https://img.shields.io/github/stars/eosphoros-ai/DB-GPT?style=social&color=white)](https://github.com/eosphoros-ai/DB-GPT/stargazers)  
   **AI-native data app development framework** with AWEL (Agentic Workflow Expression Language) and multi-model management—supports text-to-SQL, knowledge-base QA, and automated data analysis. **Best for**: teams building end-to-end LLM data applications and multi-agent analytics pipelines.
 
-- **[Wren AI](https://github.com/Canner/WrenAI)** [![GitHub stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
+- **[Wren AI](https://github.com/Canner/WrenAI)** [![GitHub_Stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
   **Open context layer for AI agents**—the most complete open-source approach to semantic text-to-SQL. **Modeling Definition Language (MDL)** stores models, relationships, calculated fields, views, and cubes as readable YAML, compiled into a `target/mdl.json` manifest. **Measured accuracy**: in a local bank-question benchmark, raw DDL-only SQL scored **0/8 correct**; raw schema plus column values scored **1/8**; Wren AI with MDL scored **6/8**. **Best for**: teams wanting an open-source semantic layer that grounds text-to-SQL in business definitions.
 
-- **[SQL Chat](https://github.com/sqlchat/sqlchat)** [![GitHub stars](https://img.shields.io/github/stars/sqlchat/sqlchat?style=social&color=white)](https://github.com/sqlchat/sqlchat/stargazers)  
+- **[SQL Chat](https://github.com/sqlchat/sqlchat)** [![GitHub_Stars](https://img.shields.io/github/stars/sqlchat/sqlchat?style=social&color=white)](https://github.com/sqlchat/sqlchat/stargazers)  
   **Chat-based SQL client**—natural language interface for querying, modifying, and exploring databases (MySQL, PostgreSQL, MSSQL, TiDB) via conversational UI. **Best for**: quick conversational database exploration in a lightweight web interface.
 
-- **[SQLCoder (Defog)](https://github.com/defog-ai/sqlcoder)** [![GitHub stars](https://img.shields.io/github/stars/defog-ai/sqlcoder?style=social&color=white)](https://github.com/defog-ai/sqlcoder/stargazers)  
+- **[SQLCoder (Defog)](https://github.com/defog-ai/sqlcoder)** [![GitHub_Stars](https://img.shields.io/github/stars/defog-ai/sqlcoder?style=social&color=white)](https://github.com/defog-ai/sqlcoder/stargazers)  
   **Open-source LLM family for text-to-SQL**—7B, 8B, and 34B variants fine-tuned specifically for generating accurate SQL from natural language schemas. **Best for**: teams wanting a dedicated text-to-SQL model to run locally or fine-tune on their schema.
 
-- **[Dataherald](https://github.com/Dataherald/dataherald)** [![GitHub stars](https://img.shields.io/github/stars/Dataherald/dataherald?style=social&color=white)](https://github.com/Dataherald/dataherald/stargazers)  
+- **[Dataherald](https://github.com/Dataherald/dataherald)** [![GitHub_Stars](https://img.shields.io/github/stars/Dataherald/dataherald?style=social&color=white)](https://github.com/Dataherald/dataherald/stargazers)  
   **Natural language-to-SQL engine**—sign up for the hosted API or self-host. **LangChain integration**: `DataheraldAPIWrapper` and `DataheraldTextToSQL` tool for agent workflows. **Best for**: teams wanting a dedicated text-to-SQL API with LangChain tooling.
 
-- **[PremSQL](https://github.com/premAI-io/premsql)** [![GitHub stars](https://img.shields.io/github/stars/premAI-io/premsql?style=social&color=white)](https://github.com/premAI-io/premsql/stargazers)  
+- **[PremSQL](https://github.com/premAI-io/premsql)** [![GitHub_Stars](https://img.shields.io/github/stars/premAI-io/premsql?style=social&color=white)](https://github.com/premAI-io/premsql/stargazers)  
   **Fully local-first text-to-SQL pipelines** designed for secure, autonomous AI-powered data analysis with execution-guided decoding, multiple connectors (PremAI, Ollama, HuggingFace, Apple MLX, OpenAI), and fine-tuning support (LoRA, QLoRA). **Best for**: teams wanting a fully local, secure text-to-SQL pipeline with error correction.
 
 ### 📦 Additional Python / PyPI Open-Source Options
